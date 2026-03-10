@@ -48,3 +48,17 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+## Mix Mentor App Flow
+
+- Tabs: `Mix`, `Explore`, `Saved`
+- Mix flow: `app/(tabs)/mix/index.tsx` -> `app/(tabs)/mix/results.tsx` -> `app/(tabs)/mix/drink/[id].tsx`
+- Explore flow: pick an explore category, then open drink detail
+- Saved flow: switch between favorites and collections, create new collections
+
+### Where logic lives
+
+- Types: `types/drinks.ts`
+- Seed data + matching function: `data/drinks.ts`
+- Favorites/collections state + persistence: `contexts/FavoritesContext.tsx`
+- Shared components: `components/ingredient-chip.tsx`, `components/drink-card.tsx`
